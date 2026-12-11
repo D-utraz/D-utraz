@@ -1,49 +1,23 @@
-# Olá, eu sou o Lorenzo Dutra Muller! 👋
+# Olá! Eu sou [seu nome] 👋
 
-### Técnico de Informática | Help Desk | Entusiasta de Hardware e Desenvolvimento
+🌱 Estou aprendendo Python e desenvolvendo meus primeiros projetos.
 
-Sou estudante do 3º ano do curso Técnico de Informática integrado ao Ensino Médio no **IFSUL** (conclusão prevista para 2027) e atualmente trabalho na área de TI da **Santalúcia Alimentos LTDA**. 
+## Sobre mim
 
-Tenho uma forte paixão por resolver problemas, otimizar sistemas e garantir que a infraestrutura tecnológica funcione com excelência. Criei este GitHub para partilhar os meus scripts de automação, documentações de suporte e também os meus projetos de código.
+- 📚 Estudando: Python, Git e GitHub
+- 🎯 Interesses: [automação, análise de dados, desenvolvimento web...]
+- 📍 [cidade/país, se quiser compartilhar]
 
----
+## Tecnologias
 
-## 🛠️ O que eu faço?
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-O meu perfil está dividido em duas grandes áreas de foco:
+## Projetos
 
-### ⚙️ Infraestrutura, Hardware e Suporte (Help Desk)
-Atuo diariamente com manutenção preventiva, diagnóstico de falhas e recuperação de dados. Aqui poderás encontrar:
-- **Scripts de Automação:** Ficheiros `.bat` e `PowerShell`.
-- **Base de Conhecimento:** Guiões e documentação passo a passo para resolução de chamados frequentes (utilizando metodologias de sistemas como o GLPI).
-- **Manuais de Diagnóstico:** Procedimentos de testes de bancada para componentes (RAM, SSD/HDD, etc.).
+- [Nome do projeto](link): breve descrição do que ele faz.
 
-### 💻 Programação e Desenvolvimento
-Como técnico em formação, também desenvolvo as minhas lógicas de programação. Nesta secção partilho:
-- Projetos académicos desenvolvidos no IFSUL.
-- Aplicações simples e scripts focados na facilitação do dia a dia da área de TI.
-  
----
+## Contato
 
-## 🚀 Tecnologias e Ferramentas
-
-**Hardware e Suporte:**
-- Manutenção de Desktops e Portáteis (Notebooks)
-- Instalação e Configuração de Sistemas Operativos (Windows / Linux)
-- Gestão de Chamados e Help Desk (GLPI)
-- Recuperação e Gestão de Dados
-
-**Desenvolvimento e Escritório:**
-- Pacote Office Avançado (Word, Excel)
-- Lógica de Programação
-- Java, C, Css, Pascal
-
----
-
-## 📫 Como entrar em contacto comigo:
-
-- **Email:** [Mullerdutralorenzo@gmail.com](mailto:Mullerdutralorenzo@gmail.com)
-- **Localização:** Camaquã, RS - Brasil
-
----
-⭐️ *Obrigado por visitares o meu perfil! Sente-te à vontade para explorar os meus repositórios abaixo.*
+- [LinkedIn](seu-link)
