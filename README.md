@@ -29,9 +29,8 @@ Sou o Lorenzo e estou aprendendo programação enquanto desenvolvo projetos prá
 <br>
 
 - Fundamentos de programação com Python
-- Scripts e automações para Windows e Linux
+- Sistema Windows e Linux
 - Desenvolvimento web e personalização de interfaces
-- Projetos que simplificam tarefas de suporte e manutenção
 
 </details>
 
@@ -43,6 +42,7 @@ Sou o Lorenzo e estou aprendendo programação enquanto desenvolvo projetos prá
 | [🖥️ Ferramentas de sistema](https://github.com/D-utraz/ferramentas-sistema-diagnostico) | Scripts para diagnóstico, manutenção e automação em Windows e Linux. |
 | [🎨 Tema personalizado para GLPI](https://github.com/D-utraz/glpi-custom-theme) | Tema CSS para personalizar a interface do GLPI. |
 | [🐍 PyTraining](https://github.com/D-utraz/PyTraining) | Exercícios para praticar lógica e os fundamentos de Python. |
+
 
 <details>
 <summary>🔎 Quer conhecer os outros repositórios?</summary>
